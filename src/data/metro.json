@@ -1,0 +1,456 @@
+{
+  "_note": "SAMPLE DATA. km/minutes/fares are placeholders. Verify with PMRCL (patnametro.bihar.gov.in) before release.",
+  "version": 1,
+  "interchangeMinutes": 5,
+  "dwellMinutesPerStop": 0.5,
+  "lines": [
+    {
+      "id": "blue",
+      "name": "Blue Line",
+      "color": "#1E6FD9",
+      "order": [
+        "new_isbt",
+        "zero_mile",
+        "bhoothnath",
+        "khemni_chak",
+        "malahi_pakri",
+        "rajendra_nagar",
+        "moin_ul_haq",
+        "patna_university",
+        "pmch",
+        "gandhi_maidan",
+        "akashvani",
+        "patna_junction"
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red Line",
+      "color": "#D93025",
+      "order": [
+        "danapur",
+        "saguna_more",
+        "rps_more",
+        "patliputra",
+        "rukanpura",
+        "raja_bazar",
+        "patna_zoo",
+        "vikas_bhawan",
+        "vidyut_bhawan",
+        "patna_junction",
+        "mithapur",
+        "ramkrishna_nagar",
+        "jaganpura",
+        "khemni_chak"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "new_isbt",
+      "name": "New ISBT",
+      "hi": "न्यू आईएसबीटी",
+      "lines": [
+        "blue"
+      ],
+      "status": "operational"
+    },
+    {
+      "id": "zero_mile",
+      "name": "Zero Mile",
+      "hi": "जीरो माइल",
+      "lines": [
+        "blue"
+      ],
+      "status": "operational"
+    },
+    {
+      "id": "bhoothnath",
+      "name": "Bhoothnath",
+      "hi": "भूतनाथ",
+      "lines": [
+        "blue"
+      ],
+      "status": "operational"
+    },
+    {
+      "id": "khemni_chak",
+      "name": "Khemni Chak",
+      "hi": "खेमनीचक",
+      "lines": [
+        "blue",
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "malahi_pakri",
+      "name": "Malahi Pakri",
+      "hi": "मलाही पकड़ी",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "rajendra_nagar",
+      "name": "Rajendra Nagar",
+      "hi": "राजेंद्र नगर",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "moin_ul_haq",
+      "name": "Moin-ul-Haq Stadium",
+      "hi": "मोइनुल हक स्टेडियम",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "patna_university",
+      "name": "Patna University",
+      "hi": "पटना विश्वविद्यालय",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "pmch",
+      "name": "PMCH",
+      "hi": "पीएमसीएच",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "gandhi_maidan",
+      "name": "Gandhi Maidan",
+      "hi": "गांधी मैदान",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "akashvani",
+      "name": "Akashvani",
+      "hi": "आकाशवाणी",
+      "lines": [
+        "blue"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "patna_junction",
+      "name": "Patna Junction",
+      "hi": "पटना जंक्शन",
+      "lines": [
+        "blue",
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "danapur",
+      "name": "Danapur Cantonment",
+      "hi": "दानापुर छावनी",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "saguna_more",
+      "name": "Saguna More",
+      "hi": "सगुना मोड़",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "rps_more",
+      "name": "RPS More",
+      "hi": "आर पी एस मोड़",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "patliputra",
+      "name": "Patliputra",
+      "hi": "पाटलिपुत्र",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "rukanpura",
+      "name": "Rukanpura",
+      "hi": "रुकनपुरा",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "raja_bazar",
+      "name": "Raja Bazar",
+      "hi": "राजा बाजार",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "patna_zoo",
+      "name": "Patna Zoo",
+      "hi": "चिड़ियाघर",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "vikas_bhawan",
+      "name": "Vikas Bhawan",
+      "hi": "विकास भवन",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "vidyut_bhawan",
+      "name": "Vidyut Bhawan",
+      "hi": "विद्युत भवन",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "mithapur",
+      "name": "Mithapur",
+      "hi": "मीठापुर",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "ramkrishna_nagar",
+      "name": "Ramkrishna Nagar",
+      "hi": "रामकृष्ण नगर",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
+      "id": "jaganpura",
+      "name": "Jaganpura",
+      "hi": "जगनपुरा",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    }
+  ],
+  "segments": [
+    {
+      "line": "blue",
+      "from": "new_isbt",
+      "to": "zero_mile",
+      "km": 1.6,
+      "minutes": 3
+    },
+    {
+      "line": "blue",
+      "from": "zero_mile",
+      "to": "bhoothnath",
+      "km": 2.7,
+      "minutes": 5
+    },
+    {
+      "line": "blue",
+      "from": "bhoothnath",
+      "to": "khemni_chak",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "khemni_chak",
+      "to": "malahi_pakri",
+      "km": 1.2,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "malahi_pakri",
+      "to": "rajendra_nagar",
+      "km": 1.4,
+      "minutes": 3
+    },
+    {
+      "line": "blue",
+      "from": "rajendra_nagar",
+      "to": "moin_ul_haq",
+      "km": 1.2,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "moin_ul_haq",
+      "to": "patna_university",
+      "km": 1.1,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "patna_university",
+      "to": "pmch",
+      "km": 1.0,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "pmch",
+      "to": "gandhi_maidan",
+      "km": 1.1,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "gandhi_maidan",
+      "to": "akashvani",
+      "km": 0.9,
+      "minutes": 2
+    },
+    {
+      "line": "blue",
+      "from": "akashvani",
+      "to": "patna_junction",
+      "km": 1.1,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "danapur",
+      "to": "saguna_more",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "saguna_more",
+      "to": "rps_more",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "rps_more",
+      "to": "patliputra",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "patliputra",
+      "to": "rukanpura",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "rukanpura",
+      "to": "raja_bazar",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "raja_bazar",
+      "to": "patna_zoo",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "patna_zoo",
+      "to": "vikas_bhawan",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "vikas_bhawan",
+      "to": "vidyut_bhawan",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "vidyut_bhawan",
+      "to": "patna_junction",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "patna_junction",
+      "to": "mithapur",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "mithapur",
+      "to": "ramkrishna_nagar",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "ramkrishna_nagar",
+      "to": "jaganpura",
+      "km": 1.3,
+      "minutes": 2
+    },
+    {
+      "line": "red",
+      "from": "jaganpura",
+      "to": "khemni_chak",
+      "km": 1.3,
+      "minutes": 2
+    }
+  ],
+  "fares": [
+    {
+      "maxKm": 2,
+      "price": 15
+    },
+    {
+      "maxKm": 5,
+      "price": 30
+    },
+    {
+      "maxKm": 10,
+      "price": 35
+    },
+    {
+      "maxKm": 999,
+      "price": 40
+    }
+  ]
+}
