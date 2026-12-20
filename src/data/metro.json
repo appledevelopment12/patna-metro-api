@@ -38,6 +38,7 @@
         "vikas_bhawan",
         "vidyut_bhawan",
         "patna_junction",
+        "cnlu",
         "mithapur",
         "ramkrishna_nagar",
         "jaganpura",
@@ -238,6 +239,15 @@
       "status": "under_construction"
     },
     {
+      "id": "cnlu",
+      "name": "CNLU",
+      "hi": "सीएनएलयू",
+      "lines": [
+        "red"
+      ],
+      "status": "under_construction"
+    },
+    {
       "id": "mithapur",
       "name": "Mithapur",
       "hi": "मीठापुर",
@@ -409,9 +419,16 @@
     {
       "line": "red",
       "from": "patna_junction",
+      "to": "cnlu",
+      "km": 0.7,
+      "minutes": 1
+    },
+    {
+      "line": "red",
+      "from": "cnlu",
       "to": "mithapur",
-      "km": 1.3,
-      "minutes": 2
+      "km": 0.9,
+      "minutes": 1
     },
     {
       "line": "red",

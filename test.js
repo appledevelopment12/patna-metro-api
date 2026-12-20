@@ -21,7 +21,7 @@ console.log('ALL TESTS PASSED');
 // complete-network checks
 const { data } = require('./src/router');
 assert.strictEqual(data.lines.find(l => l.id === 'blue').order.length, 12);
-assert.strictEqual(data.lines.find(l => l.id === 'red').order.length, 14);
+assert.strictEqual(data.lines.find(l => l.id === 'red').order.length, 15);  // includes CNLU
 let x = findRoute('danapur', 'new_isbt', { includePlanned: true });
 console.log('Danapur -> New ISBT:', x.totalStations, 'stations,', x.lineChanges, 'change,', x.estimatedMinutes, 'min, Rs', x.fare);
 console.log('  change at:', x.steps.find(s => s.interchangeTo).name, '->', x.steps.find(s => s.interchangeTo).interchangeTo);

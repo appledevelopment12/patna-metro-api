@@ -1,5 +1,7 @@
 const express = require('express');
 const cors = require('cors');
+const path = require('path');
+const placesData = require('./src/data/places.json');
 const { findRoute, searchStations, data } = require('./src/router');
 
 const app = express();
@@ -35,6 +37,30 @@ app.get('/api/route', (req, res) => {
 });
 
 app.get('/api/fares', (_req, res) => res.json(data.fares));
+
+// ---- Explore Patna ----
+// /api/places                 -> all places
+// /api/places?category=food   -> tourist | food | shopping | parking
+// /api/places?q=golghar       -> search (English / Hindi)
+app.get('/api/places', (req, res) => {
+  const { category, q } = req.query;
+  let list = placesData.places;
+  if (category) list = list.filter(p => p.category === category);
+  if (q) {
+    const needle = String(q).toLowerCase();
+    list = list.filter(p => [p.name, p.hi, p.kind, p.kindHi].some(t => (t || '').toLowerCase().includes(needle)));
+  }
+  res.json(list);
+});
+
+app.get('/api/places/:id', (req, res) => {
+  const place = placesData.places.find(p => p.id === req.params.id);
+  if (!place) return res.status(404).json({ error: 'NOT_FOUND' });
+  res.json(place);
+});
+
+// Photos (on Vercel the public/ folder is served directly; this line is for `npm start`)
+app.use('/places', express.static(path.join(__dirname, 'public', 'places')));
 
 // Unknown paths -> JSON 404 (instead of an HTML page)
 app.use((_req, res) => res.status(404).json({ error: 'NOT_FOUND' }));

@@ -14,8 +14,13 @@
 | GET /api/route?from=new_isbt&to=bhoothnath | route, time, fare, line changes |
 | GET /api/route?...&includePlanned=true | include under-construction stations |
 | GET /api/fares | fare slabs |
+| GET /api/places?category=tourist | Explore Patna places (tourist / food / shopping / parking) |
+| GET /api/places/golghar | one place |
+| GET /places/banner_golghar.png | place photo |
 
 ## Update data
+Places: edit `src/data/places.json`; replace photos in `public/places/` with your own (same file names).
+
 Edit `src/data/metro.json` only (stations, status, km, minutes, fares).
 When a station opens: change its `status` to `operational`.
 NOTE: km / minutes / fares are PLACEHOLDERS - verify with PMRCL.
